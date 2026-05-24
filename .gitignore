@@ -1,0 +1,30 @@
+# Environment variables — never commit secrets
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Data — reports contain user submissions
+backend/data/reports.json
+
+# Frontend build output
+frontend/dist/
+frontend/.vite/
+frontend/node_modules/
+
+# Development scripts and screenshots
+*.ps1
+*.png
+preview*.html
+v3_preview.html
+
+# OS
+.DS_Store
+Thumbs.db
